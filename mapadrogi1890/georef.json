@@ -64,22 +64,6 @@
         "type": "Feature",
         "properties": {
           "resourceCoords": [
-            3201,
-            9154
-          ]
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            17.8,
-            52.1666667
-          ]
-        }
-      },
-      {
-        "type": "Feature",
-        "properties": {
-          "resourceCoords": [
             3077,
             9251
           ]
@@ -288,22 +272,6 @@
         "type": "Feature",
         "properties": {
           "resourceCoords": [
-            4637,
-            10359
-          ]
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            17.95,
-            52.1013889
-          ]
-        }
-      },
-      {
-        "type": "Feature",
-        "properties": {
-          "resourceCoords": [
             4756,
             10100
           ]
@@ -457,6 +425,22 @@
           "coordinates": [
             18.0,
             52.11667
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            5595,
+            9432
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            18.02724,
+            52.15114
           ]
         }
       },
