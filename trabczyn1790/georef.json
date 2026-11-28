@@ -1,0 +1,177 @@
+{
+  "@context": [
+    "http://iiif.io/api/extension/georef/1/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "type": "Annotation",
+  "motivation": "georeferencing",
+  "target": {
+    "type": "SpecificResource",
+    "source": {
+      "id": "https://takaji10.github.io/triebenfeld-maps/trabczyn1790",
+      "type": "ImageService3",
+      "profile": "level0",
+      "width": 4590,
+      "height": 5319
+    },
+    "selector": {
+      "type": "SvgSelector",
+      "value": "<svg width=\"4590\" height=\"5319\"><polygon points=\"0,0 4590,0 4590,5319 0,5319\" /></svg>"
+    }
+  },
+  "body": {
+    "type": "FeatureCollection",
+    "transformation": {
+      "type": "polynomial",
+      "options": {
+        "order": 1
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            2139,
+            2370
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.947475,
+            52.125616
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            2441,
+            2560
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            18.0,
+            52.11667
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            2093,
+            2346
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.93077,
+            52.12586
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            1920,
+            2123
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.90016,
+            52.16899
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            2104,
+            2130
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.92293,
+            52.16728
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            2111,
+            2203
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.93662,
+            52.14177
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            2274,
+            2288
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.95845,
+            52.14318
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            2680,
+            2192
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            18.02724,
+            52.15114
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            2483,
+            2361
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.991958,
+            52.135513
+          ]
+        }
+      }
+    ]
+  }
+}
