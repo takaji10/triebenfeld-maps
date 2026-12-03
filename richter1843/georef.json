@@ -384,22 +384,6 @@
         "type": "Feature",
         "properties": {
           "resourceCoords": [
-            6489,
-            10398
-          ]
-        },
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            17.932797,
-            52.119801
-          ]
-        }
-      },
-      {
-        "type": "Feature",
-        "properties": {
-          "resourceCoords": [
             6712,
             9154
           ]
