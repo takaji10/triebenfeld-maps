@@ -395,6 +395,22 @@
             52.15114
           ]
         }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            5688,
+            4022
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.687134,
+            52.1694332
+          ]
+        }
       }
     ]
   }

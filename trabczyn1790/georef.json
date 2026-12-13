@@ -171,6 +171,22 @@
             52.135513
           ]
         }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            1052,
+            2170
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.687134,
+            52.1694332
+          ]
+        }
       }
     ]
   }

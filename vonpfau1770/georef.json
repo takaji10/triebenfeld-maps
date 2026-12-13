@@ -48,6 +48,22 @@
         "type": "Feature",
         "properties": {
           "resourceCoords": [
+            1771,
+            5564
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.84485,
+            52.13301
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
             2594,
             5070
           ]
@@ -281,6 +297,22 @@
           "coordinates": [
             17.93662,
             52.14177
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            996,
+            5248
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.8,
+            52.1666667
           ]
         }
       }
