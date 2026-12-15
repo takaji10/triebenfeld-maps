@@ -1,0 +1,97 @@
+{
+  "@context": [
+    "http://iiif.io/api/extension/georef/1/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "type": "Annotation",
+  "motivation": "georeferencing",
+  "target": {
+    "type": "SpecificResource",
+    "source": {
+      "id": "https://takaji10.github.io/triebenfeld-maps/zagorowo1799",
+      "type": "ImageService3",
+      "profile": "level0",
+      "width": 9729,
+      "height": 10850
+    },
+    "selector": {
+      "type": "SvgSelector",
+      "value": "<svg width=\"9729\" height=\"10850\"><polygon points=\"0,0 9729,0 9729,10850 0,10850\" /></svg>"
+    }
+  },
+  "body": {
+    "type": "FeatureCollection",
+    "transformation": {
+      "type": "polynomial",
+      "options": {
+        "order": 1
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            5050,
+            8484
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.8972864144,
+            52.167812209
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            4437,
+            4854
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.8993892663,
+            52.1807608286
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            1113,
+            974
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.8929814689,
+            52.2039806018
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            6004,
+            7765
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.9039356106,
+            52.1689076089
+          ]
+        }
+      }
+    ]
+  }
+}

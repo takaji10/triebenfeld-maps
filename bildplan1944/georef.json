@@ -1,0 +1,97 @@
+{
+  "@context": [
+    "http://iiif.io/api/extension/georef/1/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "type": "Annotation",
+  "motivation": "georeferencing",
+  "target": {
+    "type": "SpecificResource",
+    "source": {
+      "id": "https://takaji10.github.io/triebenfeld-maps/bildplan1944",
+      "type": "ImageService3",
+      "profile": "level0",
+      "width": 14405,
+      "height": 14425
+    },
+    "selector": {
+      "type": "SvgSelector",
+      "value": "<svg width=\"14405\" height=\"14425\"><polygon points=\"0,0 14405,0 14405,14425 0,14425\" /></svg>"
+    }
+  },
+  "body": {
+    "type": "FeatureCollection",
+    "transformation": {
+      "type": "polynomial",
+      "options": {
+        "order": 1
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            10094,
+            11747
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.9601144784,
+            52.0101139129
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            3243,
+            11953
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.8538238996,
+            52.008211967
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            2538,
+            2930
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.8430950636,
+            52.0935481459
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            11984,
+            3259
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.989071607,
+            52.0904632086
+          ]
+        }
+      }
+    ]
+  }
+}
