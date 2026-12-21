@@ -1,0 +1,97 @@
+{
+  "@context": [
+    "http://iiif.io/api/extension/georef/1/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "type": "Annotation",
+  "motivation": "georeferencing",
+  "target": {
+    "type": "SpecificResource",
+    "source": {
+      "id": "https://takaji10.github.io/triebenfeld-maps/blaeu1665",
+      "type": "ImageService3",
+      "profile": "level0",
+      "width": 7588,
+      "height": 6573
+    },
+    "selector": {
+      "type": "SvgSelector",
+      "value": "<svg width=\"7588\" height=\"6573\"><polygon points=\"0,0 7588,0 7588,6573 0,6573\" /></svg>"
+    }
+  },
+  "body": {
+    "type": "FeatureCollection",
+    "transformation": {
+      "type": "polynomial",
+      "options": {
+        "order": 1
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            3319,
+            4757
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            16.0863447184,
+            51.6622276758
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            1643,
+            3024
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            14.5398473734,
+            52.3459318715
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            5904,
+            1522
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.9194736474,
+            52.9520251242
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            6221,
+            3873
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.9597282403,
+            52.1409475991
+          ]
+        }
+      }
+    ]
+  }
+}
